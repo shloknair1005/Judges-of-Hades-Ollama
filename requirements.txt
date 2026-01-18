@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+
+langgraph
+langchain-core
+
+supabase<2.0.0
+
+# Local AI models
+transformers
+torch
+accelerate
+sentencepiece
